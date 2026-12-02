@@ -10,7 +10,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890571+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336526+00:00"
   },
   {
     "id": "HO00010124",
@@ -24,7 +24,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890625+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336580+00:00"
   },
   {
     "id": "HO00009716",
@@ -37,21 +37,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890655+00:00"
-  },
-  {
-    "id": "HO00010257",
-    "titulo": "La gallina",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010257?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010257",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Chapultepec",
-      "Las Artes"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890682+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336610+00:00"
   },
   {
     "id": "HO00010122",
@@ -66,21 +52,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890704+00:00"
-  },
-  {
-    "id": "HO00010260",
-    "titulo": "Las corrientes",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010260?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010260",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Chapultepec",
-      "Las Artes"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890727+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336638+00:00"
   },
   {
     "id": "HO00010268",
@@ -94,7 +66,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890750+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336662+00:00"
   },
   {
     "id": "HO00010270",
@@ -109,7 +81,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890773+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336684+00:00"
   },
   {
     "id": "HO00010269",
@@ -126,7 +98,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890794+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336708+00:00"
   },
   {
     "id": "HO00010363",
@@ -143,7 +115,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890812+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336731+00:00"
   },
   {
     "id": "HO00010151",
@@ -157,7 +129,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890835+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336752+00:00"
   },
   {
     "id": "HO00010259",
@@ -171,7 +143,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890855+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336773+00:00"
   },
   {
     "id": "HO00010258",
@@ -185,7 +157,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890874+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336794+00:00"
   },
   {
     "id": "HO00010123",
@@ -201,7 +173,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890893+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336813+00:00"
   },
   {
     "id": "HO00010348",
@@ -218,7 +190,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:12.890914+00:00"
+    "fecha_scrape": "2026-12-02T12:08:04.336834+00:00"
   },
   {
     "id": "HO00010354",
@@ -231,20 +203,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:15.331005+00:00"
-  },
-  {
-    "id": "HO00010402",
-    "titulo": "Cobarde",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010402?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010402",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Las Artes"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:15.331064+00:00"
+    "fecha_scrape": "2026-12-02T12:08:06.400457+00:00"
   },
   {
     "id": "HO00010273",
@@ -257,7 +216,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:15.331085+00:00"
+    "fecha_scrape": "2026-12-02T12:08:06.400517+00:00"
   },
   {
     "id": "HO00010184",
@@ -270,7 +229,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:15.331107+00:00"
+    "fecha_scrape": "2026-12-02T12:08:06.400540+00:00"
   },
   {
     "id": "HO00009930",
@@ -284,7 +243,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:15.331158+00:00"
+    "fecha_scrape": "2026-12-02T12:08:06.400560+00:00"
   },
   {
     "id": "HO00009939",
@@ -299,7 +258,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:15.331235+00:00"
+    "fecha_scrape": "2026-12-02T12:08:06.400615+00:00"
   },
   {
     "id": "HO00010065",
@@ -315,7 +274,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:15.331254+00:00"
+    "fecha_scrape": "2026-12-02T12:08:06.400635+00:00"
   },
   {
     "id": "HO00005557",
@@ -328,7 +287,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:15.331366+00:00"
+    "fecha_scrape": "2026-12-02T12:08:06.400736+00:00"
   },
   {
     "id": "HO00010267",
@@ -341,20 +300,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.193878+00:00"
-  },
-  {
-    "id": "HO00010283",
-    "titulo": "Adriana del Río, actriz",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010283?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010283",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.193918+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.561240+00:00"
   },
   {
     "id": "HO00009552",
@@ -367,7 +313,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.193940+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.561283+00:00"
   },
   {
     "id": "HO00010284",
@@ -380,7 +326,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.193960+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.561305+00:00"
   },
   {
     "id": "HO00009528",
@@ -393,7 +339,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.193978+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.561325+00:00"
   },
   {
     "id": "HO00009477",
@@ -406,7 +352,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.193996+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.561347+00:00"
   },
   {
     "id": "HO00010075",
@@ -419,7 +365,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194016+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562496+00:00"
   },
   {
     "id": "HO00010078",
@@ -432,7 +378,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194035+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562548+00:00"
   },
   {
     "id": "HO00009609",
@@ -445,7 +391,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194053+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562574+00:00"
   },
   {
     "id": "HO00009792",
@@ -458,7 +404,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194073+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562595+00:00"
   },
   {
     "id": "HO00010271",
@@ -471,7 +417,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194127+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562652+00:00"
   },
   {
     "id": "HO00010241",
@@ -484,7 +430,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194258+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562754+00:00"
   },
   {
     "id": "HO00009789",
@@ -497,7 +443,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194279+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562771+00:00"
   },
   {
     "id": "HO00007898",
@@ -510,7 +456,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194299+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562790+00:00"
   },
   {
     "id": "HO00010213",
@@ -523,7 +469,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194318+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562809+00:00"
   },
   {
     "id": "HO00010096",
@@ -536,7 +482,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194337+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562828+00:00"
   },
   {
     "id": "HO00010058",
@@ -549,6 +495,6 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-01T04:22:18.194356+00:00"
+    "fecha_scrape": "2026-12-02T12:08:09.562848+00:00"
   }
 ]

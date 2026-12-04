@@ -1,5 +1,19 @@
 [
   {
+    "id": "HO00010395",
+    "titulo": "¡Behemoth! Una vida en piezas",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010395?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010395",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:48.968772+00:00"
+  },
+  {
     "id": "HO00009184",
     "titulo": "Boca vieja",
     "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009184?referenceScheme=Cinema&allowPlaceHolder",
@@ -10,21 +24,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.863903+00:00"
-  },
-  {
-    "id": "HO00010124",
-    "titulo": "Ciudad de muertos",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010124?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010124",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Chapultepec",
-      "Las Artes"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.863954+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.968828+00:00"
   },
   {
     "id": "HO00009716",
@@ -37,28 +37,13 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.863980+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.968860+00:00"
   },
   {
-    "id": "HO00010122",
-    "titulo": "La venganza del Charro Negro",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010122?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010122",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Chapultepec",
-      "Las Artes",
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.864005+00:00"
-  },
-  {
-    "id": "HO00010268",
-    "titulo": "Los Doors",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010268?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010268",
+    "id": "HO00010396",
+    "titulo": "Diplo en el reino de los dibujos perdidos",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010396?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010396",
     "sala": "Cineteca Nacional",
     "sedes": [
       "Chapultepec",
@@ -66,7 +51,123 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.864027+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.968889+00:00"
+  },
+  {
+    "id": "HO00010410",
+    "titulo": "El circo",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010410?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010410",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes",
+      "México"
+    ],
+    "versiones": [
+      "DOB"
+    ],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:48.968912+00:00"
+  },
+  {
+    "id": "HO00010394",
+    "titulo": "El circo",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010394?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010394",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes",
+      "México"
+    ],
+    "versiones": [
+      "SUB"
+    ],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:48.968935+00:00"
+  },
+  {
+    "id": "HO00010264",
+    "titulo": "El deshielo",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010264?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010264",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:48.968960+00:00"
+  },
+  {
+    "id": "HO00010261",
+    "titulo": "El hombre más solitario de la ciudad",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010261?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010261",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:48.968985+00:00"
+  },
+  {
+    "id": "HO00010262",
+    "titulo": "El sentido de la vida",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010262?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010262",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:48.969006+00:00"
+  },
+  {
+    "id": "HO00008732",
+    "titulo": "Hombres íntegros",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00008732?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00008732",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:48.969029+00:00"
+  },
+  {
+    "id": "HO00010263",
+    "titulo": "Light Pillar",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010263?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010263",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:48.969049+00:00"
+  },
+  {
+    "id": "HO00008087",
+    "titulo": "Los años heridos",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00008087?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00008087",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:48.969070+00:00"
   },
   {
     "id": "HO00010270",
@@ -81,7 +182,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.864045+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.969090+00:00"
   },
   {
     "id": "HO00010269",
@@ -98,7 +199,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.864065+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.969110+00:00"
   },
   {
     "id": "HO00010363",
@@ -115,7 +216,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.864086+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.969129+00:00"
   },
   {
     "id": "HO00010151",
@@ -129,7 +230,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.864105+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.969151+00:00"
   },
   {
     "id": "HO00010259",
@@ -143,7 +244,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.864121+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.969172+00:00"
   },
   {
     "id": "HO00010258",
@@ -157,7 +258,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.864138+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.969192+00:00"
   },
   {
     "id": "HO00010123",
@@ -167,13 +268,14 @@
     "sala": "Cineteca Nacional",
     "sedes": [
       "Chapultepec",
-      "Las Artes"
+      "Las Artes",
+      "México"
     ],
     "versiones": [
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.864153+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.969211+00:00"
   },
   {
     "id": "HO00010348",
@@ -190,7 +292,20 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:54.864171+00:00"
+    "fecha_scrape": "2026-12-04T21:46:48.969232+00:00"
+  },
+  {
+    "id": "HO00010407",
+    "titulo": "Brother verses brother",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010407?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010407",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Las Artes"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:51.246968+00:00"
   },
   {
     "id": "HO00010354",
@@ -203,7 +318,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:56.988763+00:00"
+    "fecha_scrape": "2026-12-04T21:46:51.247007+00:00"
   },
   {
     "id": "HO00010273",
@@ -216,7 +331,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:56.988844+00:00"
+    "fecha_scrape": "2026-12-04T21:46:51.247051+00:00"
   },
   {
     "id": "HO00010184",
@@ -229,52 +344,33 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:56.988864+00:00"
+    "fecha_scrape": "2026-12-04T21:46:51.247209+00:00"
   },
   {
-    "id": "HO00009930",
-    "titulo": "La pequeña hermana",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009930?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009930",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Las Artes",
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:56.988884+00:00"
-  },
-  {
-    "id": "HO00009939",
-    "titulo": "Mary y Max",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009939?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009939",
+    "id": "HO00009309",
+    "titulo": "Las hijas del viento",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009309?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009309",
     "sala": "Cineteca Nacional",
     "sedes": [
       "Las Artes"
     ],
-    "versiones": [
-      "DOB"
-    ],
+    "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:56.988950+00:00"
+    "fecha_scrape": "2026-12-04T21:46:51.247231+00:00"
   },
   {
-    "id": "HO00010065",
-    "titulo": "Mary y Max",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010065?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010065",
+    "id": "HO00010268",
+    "titulo": "Los Doors",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010268?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010268",
     "sala": "Cineteca Nacional",
     "sedes": [
-      "Las Artes",
-      "México"
+      "Las Artes"
     ],
-    "versiones": [
-      "SUB"
-    ],
+    "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:56.988971+00:00"
+    "fecha_scrape": "2026-12-04T21:46:51.247270+00:00"
   },
   {
     "id": "HO00010267",
@@ -287,7 +383,20 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326307+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405257+00:00"
+  },
+  {
+    "id": "HO00010393",
+    "titulo": "¿A dónde vamos, coyote?",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010393?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010393",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:54.405295+00:00"
   },
   {
     "id": "HO00009552",
@@ -300,7 +409,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326344+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405319+00:00"
   },
   {
     "id": "HO00010284",
@@ -313,7 +422,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326366+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405340+00:00"
   },
   {
     "id": "HO00009528",
@@ -326,7 +435,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326385+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405359+00:00"
   },
   {
     "id": "HO00009477",
@@ -339,7 +448,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326401+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405379+00:00"
   },
   {
     "id": "HO00010075",
@@ -352,7 +461,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326417+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405399+00:00"
   },
   {
     "id": "HO00010078",
@@ -365,7 +474,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326435+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405458+00:00"
   },
   {
     "id": "HO00009609",
@@ -378,7 +487,46 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326451+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405481+00:00"
+  },
+  {
+    "id": "HO00010305",
+    "titulo": "Frío metal",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010305?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010305",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:54.405501+00:00"
+  },
+  {
+    "id": "HO00009930",
+    "titulo": "La pequeña hermana",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009930?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009930",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:54.405521+00:00"
+  },
+  {
+    "id": "HO00010122",
+    "titulo": "La venganza del Charro Negro",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010122?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010122",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:54.405540+00:00"
   },
   {
     "id": "HO00010271",
@@ -391,7 +539,22 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326494+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405560+00:00"
+  },
+  {
+    "id": "HO00010065",
+    "titulo": "Mary y Max",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010065?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010065",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [
+      "SUB"
+    ],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-04T21:46:54.405579+00:00"
   },
   {
     "id": "HO00010241",
@@ -404,7 +567,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326594+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405684+00:00"
   },
   {
     "id": "HO00009789",
@@ -417,7 +580,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326609+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405704+00:00"
   },
   {
     "id": "HO00007898",
@@ -430,7 +593,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326627+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405724+00:00"
   },
   {
     "id": "HO00010213",
@@ -443,20 +606,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326643+00:00"
-  },
-  {
-    "id": "HO00010096",
-    "titulo": "Shaun el cordero: El monstruo de Mossy Bottom",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010096?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010096",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326658+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405746+00:00"
   },
   {
     "id": "HO00010058",
@@ -469,6 +619,6 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-03T16:12:59.326674+00:00"
+    "fecha_scrape": "2026-12-04T21:46:54.405765+00:00"
   }
 ]

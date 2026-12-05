@@ -11,7 +11,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.968772+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.770961+00:00"
   },
   {
     "id": "HO00009184",
@@ -24,7 +24,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.968828+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771028+00:00"
   },
   {
     "id": "HO00009716",
@@ -37,7 +37,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.968860+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771068+00:00"
   },
   {
     "id": "HO00010396",
@@ -51,7 +51,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.968889+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771106+00:00"
   },
   {
     "id": "HO00010410",
@@ -68,7 +68,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.968912+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771137+00:00"
   },
   {
     "id": "HO00010394",
@@ -85,7 +85,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.968935+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771167+00:00"
   },
   {
     "id": "HO00010264",
@@ -99,7 +99,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.968960+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771197+00:00"
   },
   {
     "id": "HO00010261",
@@ -113,7 +113,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.968985+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771229+00:00"
   },
   {
     "id": "HO00010262",
@@ -127,7 +127,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969006+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771258+00:00"
   },
   {
     "id": "HO00008732",
@@ -140,7 +140,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969029+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771285+00:00"
   },
   {
     "id": "HO00010263",
@@ -154,7 +154,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969049+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771314+00:00"
   },
   {
     "id": "HO00008087",
@@ -167,7 +167,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969070+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771340+00:00"
   },
   {
     "id": "HO00010270",
@@ -182,7 +182,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969090+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771366+00:00"
   },
   {
     "id": "HO00010269",
@@ -199,7 +199,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969110+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771391+00:00"
   },
   {
     "id": "HO00010363",
@@ -216,7 +216,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969129+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771420+00:00"
   },
   {
     "id": "HO00010151",
@@ -230,35 +230,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969151+00:00"
-  },
-  {
-    "id": "HO00010259",
-    "titulo": "Tres amigas",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010259?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010259",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Chapultepec",
-      "Las Artes"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969172+00:00"
-  },
-  {
-    "id": "HO00010258",
-    "titulo": "Último turno",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010258?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010258",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Chapultepec",
-      "Las Artes"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969192+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771459+00:00"
   },
   {
     "id": "HO00010123",
@@ -275,7 +247,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969211+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771484+00:00"
   },
   {
     "id": "HO00010348",
@@ -292,7 +264,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:48.969232+00:00"
+    "fecha_scrape": "2026-12-05T21:40:29.771511+00:00"
   },
   {
     "id": "HO00010407",
@@ -305,7 +277,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:51.246968+00:00"
+    "fecha_scrape": "2026-12-05T21:40:32.044947+00:00"
   },
   {
     "id": "HO00010354",
@@ -318,7 +290,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:51.247007+00:00"
+    "fecha_scrape": "2026-12-05T21:40:32.044990+00:00"
   },
   {
     "id": "HO00010273",
@@ -331,7 +303,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:51.247051+00:00"
+    "fecha_scrape": "2026-12-05T21:40:32.045050+00:00"
   },
   {
     "id": "HO00010184",
@@ -344,7 +316,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:51.247209+00:00"
+    "fecha_scrape": "2026-12-05T21:40:32.045208+00:00"
   },
   {
     "id": "HO00009309",
@@ -357,7 +329,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:51.247231+00:00"
+    "fecha_scrape": "2026-12-05T21:40:32.045234+00:00"
   },
   {
     "id": "HO00010268",
@@ -370,7 +342,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:51.247270+00:00"
+    "fecha_scrape": "2026-12-05T21:40:32.045282+00:00"
   },
   {
     "id": "HO00010267",
@@ -383,7 +355,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405257+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.035752+00:00"
   },
   {
     "id": "HO00010393",
@@ -396,7 +368,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405295+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.035816+00:00"
   },
   {
     "id": "HO00009552",
@@ -409,7 +381,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405319+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.035848+00:00"
   },
   {
     "id": "HO00010284",
@@ -422,7 +394,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405340+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.035877+00:00"
   },
   {
     "id": "HO00009528",
@@ -435,7 +407,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405359+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.035905+00:00"
   },
   {
     "id": "HO00009477",
@@ -448,7 +420,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405379+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.035931+00:00"
   },
   {
     "id": "HO00010075",
@@ -461,7 +433,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405399+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.035957+00:00"
   },
   {
     "id": "HO00010078",
@@ -474,7 +446,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405458+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036033+00:00"
   },
   {
     "id": "HO00009609",
@@ -487,7 +459,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405481+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036058+00:00"
   },
   {
     "id": "HO00010305",
@@ -500,7 +472,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405501+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036083+00:00"
   },
   {
     "id": "HO00009930",
@@ -513,7 +485,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405521+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036109+00:00"
   },
   {
     "id": "HO00010122",
@@ -526,7 +498,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405540+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036133+00:00"
   },
   {
     "id": "HO00010271",
@@ -539,7 +511,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405560+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036165+00:00"
   },
   {
     "id": "HO00010065",
@@ -554,7 +526,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405579+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036189+00:00"
   },
   {
     "id": "HO00010241",
@@ -567,7 +539,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405684+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036306+00:00"
   },
   {
     "id": "HO00009789",
@@ -580,7 +552,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405704+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036330+00:00"
   },
   {
     "id": "HO00007898",
@@ -593,7 +565,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405724+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036358+00:00"
   },
   {
     "id": "HO00010213",
@@ -606,7 +578,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405746+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036384+00:00"
   },
   {
     "id": "HO00010058",
@@ -619,6 +591,6 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-04T21:46:54.405765+00:00"
+    "fecha_scrape": "2026-12-05T21:40:35.036409+00:00"
   }
 ]

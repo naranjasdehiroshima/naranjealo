@@ -11,7 +11,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511407+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.510917+00:00"
   },
   {
     "id": "HO00009184",
@@ -24,7 +24,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511459+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.510974+00:00"
   },
   {
     "id": "HO00009716",
@@ -37,7 +37,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511493+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511007+00:00"
   },
   {
     "id": "HO00010396",
@@ -51,7 +51,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511523+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511040+00:00"
   },
   {
     "id": "HO00010410",
@@ -68,7 +68,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511547+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511065+00:00"
   },
   {
     "id": "HO00010394",
@@ -85,21 +85,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511610+00:00"
-  },
-  {
-    "id": "HO00010264",
-    "titulo": "El deshielo",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010264?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010264",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Chapultepec",
-      "Las Artes"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511635+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511089+00:00"
   },
   {
     "id": "HO00008732",
@@ -112,21 +98,21 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511661+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511117+00:00"
   },
   {
-    "id": "HO00010263",
-    "titulo": "Light Pillar",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010263?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010263",
+    "id": "HO00010399",
+    "titulo": "La cena",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010399?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010399",
     "sala": "Cineteca Nacional",
     "sedes": [
       "Chapultepec",
-      "Las Artes"
+      "México"
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511682+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511142+00:00"
   },
   {
     "id": "HO00008087",
@@ -139,7 +125,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511703+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511165+00:00"
   },
   {
     "id": "HO00010270",
@@ -154,41 +140,22 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511723+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511188+00:00"
   },
   {
-    "id": "HO00010269",
-    "titulo": "Mi vecino Totoro",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010269?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010269",
+    "id": "HO00009482",
+    "titulo": "Mi robot y yo",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009482?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009482",
     "sala": "Cineteca Nacional",
     "sedes": [
       "Chapultepec",
       "Las Artes",
       "México"
     ],
-    "versiones": [
-      "DOB"
-    ],
+    "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511749+00:00"
-  },
-  {
-    "id": "HO00010363",
-    "titulo": "Mi vecino Totoro",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010363?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Chapultepec",
-      "Las Artes",
-      "México"
-    ],
-    "versiones": [
-      "SUB"
-    ],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511769+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511209+00:00"
   },
   {
     "id": "HO00010151",
@@ -202,7 +169,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511790+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511230+00:00"
   },
   {
     "id": "HO00010123",
@@ -212,13 +179,14 @@
     "sala": "Cineteca Nacional",
     "sedes": [
       "Chapultepec",
-      "Las Artes"
+      "Las Artes",
+      "México"
     ],
     "versiones": [
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511809+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511250+00:00"
   },
   {
     "id": "HO00010348",
@@ -235,20 +203,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:17.511833+00:00"
-  },
-  {
-    "id": "HO00010354",
-    "titulo": "Caballo salvaje nueve",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010354?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010354",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Las Artes"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:19.314324+00:00"
+    "fecha_scrape": "2026-12-11T06:54:25.511274+00:00"
   },
   {
     "id": "HO00010273",
@@ -261,7 +216,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:19.314384+00:00"
+    "fecha_scrape": "2026-12-11T06:54:27.169241+00:00"
   },
   {
     "id": "HO00010184",
@@ -274,7 +229,35 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:19.314463+00:00"
+    "fecha_scrape": "2026-12-11T06:54:27.169322+00:00"
+  },
+  {
+    "id": "HO00010398",
+    "titulo": "Josephine. Fragmentos de un crimen",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010398?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010398",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Las Artes",
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:27.169344+00:00"
+  },
+  {
+    "id": "HO00008662",
+    "titulo": "La eterna adolescente",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00008662?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00008662",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Las Artes",
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:27.169366+00:00"
   },
   {
     "id": "HO00009309",
@@ -287,33 +270,39 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:19.314483+00:00"
+    "fecha_scrape": "2026-12-11T06:54:27.169388+00:00"
   },
   {
-    "id": "HO00010268",
-    "titulo": "Los Doors",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010268?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010268",
+    "id": "HO00010269",
+    "titulo": "Mi vecino Totoro",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010269?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010269",
     "sala": "Cineteca Nacional",
     "sedes": [
-      "Las Artes"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:19.314521+00:00"
-  },
-  {
-    "id": "HO00010267",
-    "titulo": "¡Lumière! La aventura comienza",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010267?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010267",
-    "sala": "Cineteca Nacional",
-    "sedes": [
+      "Las Artes",
       "México"
     ],
-    "versiones": [],
+    "versiones": [
+      "DOB"
+    ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980126+00:00"
+    "fecha_scrape": "2026-12-11T06:54:27.169448+00:00"
+  },
+  {
+    "id": "HO00010363",
+    "titulo": "Mi vecino Totoro",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010363?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Las Artes",
+      "México"
+    ],
+    "versiones": [
+      "SUB"
+    ],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:27.169471+00:00"
   },
   {
     "id": "HO00010393",
@@ -326,7 +315,33 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980165+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643057+00:00"
+  },
+  {
+    "id": "HO00010267",
+    "titulo": "¡Lumière! La aventura comienza",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010267?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010267",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:31.643100+00:00"
+  },
+  {
+    "id": "HO00010175",
+    "titulo": "Ávia. El jardín de la memoria",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010175?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010175",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:31.643125+00:00"
   },
   {
     "id": "HO00009552",
@@ -339,7 +354,20 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980190+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643148+00:00"
+  },
+  {
+    "id": "HO00010413",
+    "titulo": "Cine migrante 2026 Muestra 3",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010413?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010413",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:31.643169+00:00"
   },
   {
     "id": "HO00009528",
@@ -352,33 +380,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980212+00:00"
-  },
-  {
-    "id": "HO00009477",
-    "titulo": "Convivir",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009477?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009477",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980232+00:00"
-  },
-  {
-    "id": "HO00010075",
-    "titulo": "Digger",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010075?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010075",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980252+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643190+00:00"
   },
   {
     "id": "HO00010078",
@@ -391,7 +393,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980311+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643253+00:00"
   },
   {
     "id": "HO00009609",
@@ -404,7 +406,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980332+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643274+00:00"
   },
   {
     "id": "HO00010305",
@@ -417,7 +419,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980352+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643294+00:00"
   },
   {
     "id": "HO00009930",
@@ -430,7 +432,33 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980372+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643370+00:00"
+  },
+  {
+    "id": "HO00010403",
+    "titulo": "La piedra dura y el obstinado",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010403?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010403",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:31.643391+00:00"
+  },
+  {
+    "id": "HO00010412",
+    "titulo": "La sangre llama",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010412?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010412",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:31.643412+00:00"
   },
   {
     "id": "HO00010122",
@@ -443,7 +471,20 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980393+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643432+00:00"
+  },
+  {
+    "id": "HO00010406",
+    "titulo": "Los caballeros divinos/ ¿Fin?/ Madrugada",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010406?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010406",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:31.643453+00:00"
   },
   {
     "id": "HO00010271",
@@ -456,7 +497,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980412+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643473+00:00"
   },
   {
     "id": "HO00010065",
@@ -471,7 +512,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980431+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643493+00:00"
   },
   {
     "id": "HO00010241",
@@ -484,7 +525,20 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980522+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643604+00:00"
+  },
+  {
+    "id": "HO00010408",
+    "titulo": "Ospina Cali Colombia",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010408?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010408",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:31.643624+00:00"
   },
   {
     "id": "HO00009789",
@@ -497,7 +551,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980541+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643644+00:00"
   },
   {
     "id": "HO00007898",
@@ -510,7 +564,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980561+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643665+00:00"
   },
   {
     "id": "HO00010213",
@@ -523,7 +577,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980580+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643688+00:00"
   },
   {
     "id": "HO00010058",
@@ -536,6 +590,19 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-10T04:50:21.980599+00:00"
+    "fecha_scrape": "2026-12-11T06:54:31.643714+00:00"
+  },
+  {
+    "id": "HO00010411",
+    "titulo": "Zona híbrida/ Soledad de los incendios/ Meyolotl",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010411?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010411",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-11T06:54:31.643784+00:00"
   }
 ]

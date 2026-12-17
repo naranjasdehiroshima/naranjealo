@@ -11,7 +11,22 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:28.762111+00:00"
+    "fecha_scrape": "2026-12-17T18:47:18.218277+00:00"
+  },
+  {
+    "id": "HO00010267",
+    "titulo": "¡Lumière! La aventura comienza",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010267?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010267",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes",
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:18.218347+00:00"
   },
   {
     "id": "HO00009184",
@@ -24,7 +39,20 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:28.762160+00:00"
+    "fecha_scrape": "2026-12-17T18:47:18.218437+00:00"
+  },
+  {
+    "id": "HO00009716",
+    "titulo": "De regreso a casa",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009716?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009716",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:18.218478+00:00"
   },
   {
     "id": "HO00010396",
@@ -38,7 +66,22 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:28.762185+00:00"
+    "fecha_scrape": "2026-12-17T18:47:18.218509+00:00"
+  },
+  {
+    "id": "HO00010409",
+    "titulo": "Duna: parte tres",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010409?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010409",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes",
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:18.218538+00:00"
   },
   {
     "id": "HO00010410",
@@ -55,7 +98,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:28.762211+00:00"
+    "fecha_scrape": "2026-12-17T18:47:18.218568+00:00"
   },
   {
     "id": "HO00010394",
@@ -72,7 +115,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:28.762230+00:00"
+    "fecha_scrape": "2026-12-17T18:47:18.218603+00:00"
   },
   {
     "id": "HO00008732",
@@ -85,7 +128,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:28.762249+00:00"
+    "fecha_scrape": "2026-12-17T18:47:18.218632+00:00"
   },
   {
     "id": "HO00010399",
@@ -99,7 +142,36 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:28.762267+00:00"
+    "fecha_scrape": "2026-12-17T18:47:18.218658+00:00"
+  },
+  {
+    "id": "HO00010254",
+    "titulo": "Look Back",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010254?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010254",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:18.218682+00:00"
+  },
+  {
+    "id": "HO00010255",
+    "titulo": "Lumière ¡La aventura continúa!",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010255?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010255",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes",
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:18.218709+00:00"
   },
   {
     "id": "HO00010270",
@@ -114,7 +186,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:28.762287+00:00"
+    "fecha_scrape": "2026-12-17T18:47:18.218734+00:00"
   },
   {
     "id": "HO00009482",
@@ -129,7 +201,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:28.762307+00:00"
+    "fecha_scrape": "2026-12-17T18:47:18.218759+00:00"
   },
   {
     "id": "HO00010151",
@@ -143,7 +215,75 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:28.762324+00:00"
+    "fecha_scrape": "2026-12-17T18:47:18.218785+00:00"
+  },
+  {
+    "id": "HO00010401",
+    "titulo": "Palestina 36",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010401?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010401",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:18.218808+00:00"
+  },
+  {
+    "id": "HO00007014",
+    "titulo": "Un reino para todos nosotros",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00007014?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00007014",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:18.218836+00:00"
+  },
+  {
+    "id": "HO00010416",
+    "titulo": "Werwulf",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010416?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010416",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Chapultepec",
+      "Las Artes"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:18.218862+00:00"
+  },
+  {
+    "id": "HO00009858",
+    "titulo": "Calle Málaga",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009858?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009858",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Las Artes"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:20.377840+00:00"
+  },
+  {
+    "id": "HO00010402",
+    "titulo": "Cobarde",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010402?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010402",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "Las Artes",
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:20.377882+00:00"
   },
   {
     "id": "HO00010273",
@@ -156,7 +296,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:30.509228+00:00"
+    "fecha_scrape": "2026-12-17T18:47:20.377936+00:00"
   },
   {
     "id": "HO00010184",
@@ -169,7 +309,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:30.509293+00:00"
+    "fecha_scrape": "2026-12-17T18:47:20.378036+00:00"
   },
   {
     "id": "HO00010398",
@@ -183,7 +323,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:30.509309+00:00"
+    "fecha_scrape": "2026-12-17T18:47:20.378063+00:00"
   },
   {
     "id": "HO00008662",
@@ -197,7 +337,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:30.509325+00:00"
+    "fecha_scrape": "2026-12-17T18:47:20.378088+00:00"
   },
   {
     "id": "HO00009309",
@@ -210,7 +350,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:30.509342+00:00"
+    "fecha_scrape": "2026-12-17T18:47:20.378112+00:00"
   },
   {
     "id": "HO00010269",
@@ -219,13 +359,14 @@
     "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010269",
     "sala": "Cineteca Nacional",
     "sedes": [
-      "Las Artes"
+      "Las Artes",
+      "México"
     ],
     "versiones": [
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:30.509385+00:00"
+    "fecha_scrape": "2026-12-17T18:47:20.378279+00:00"
   },
   {
     "id": "HO00010363",
@@ -234,13 +375,14 @@
     "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363",
     "sala": "Cineteca Nacional",
     "sedes": [
-      "Las Artes"
+      "Las Artes",
+      "México"
     ],
     "versiones": [
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:30.509400+00:00"
+    "fecha_scrape": "2026-12-17T18:47:20.378305+00:00"
   },
   {
     "id": "HO00010123",
@@ -255,7 +397,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:30.509414+00:00"
+    "fecha_scrape": "2026-12-17T18:47:20.378435+00:00"
   },
   {
     "id": "HO00010348",
@@ -271,7 +413,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:30.509432+00:00"
+    "fecha_scrape": "2026-12-17T18:47:20.378466+00:00"
   },
   {
     "id": "HO00010393",
@@ -284,20 +426,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587113+00:00"
-  },
-  {
-    "id": "HO00010267",
-    "titulo": "¡Lumière! La aventura comienza",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010267?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010267",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587150+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804262+00:00"
   },
   {
     "id": "HO00010175",
@@ -310,7 +439,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587174+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804339+00:00"
   },
   {
     "id": "HO00009552",
@@ -323,7 +452,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587194+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804381+00:00"
   },
   {
     "id": "HO00009528",
@@ -336,7 +465,20 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587211+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804432+00:00"
+  },
+  {
+    "id": "HO00010400",
+    "titulo": "Diamantes",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010400?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010400",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:23.804459+00:00"
   },
   {
     "id": "HO00010078",
@@ -349,7 +491,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587259+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804559+00:00"
   },
   {
     "id": "HO00009609",
@@ -362,7 +504,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587274+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804588+00:00"
   },
   {
     "id": "HO00010305",
@@ -375,7 +517,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587290+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804614+00:00"
   },
   {
     "id": "HO00009930",
@@ -388,7 +530,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587350+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804705+00:00"
   },
   {
     "id": "HO00010122",
@@ -401,20 +543,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587365+00:00"
-  },
-  {
-    "id": "HO00010406",
-    "titulo": "Los caballeros divinos/ ¿Fin?/ Madrugada",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010406?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010406",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587380+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804729+00:00"
   },
   {
     "id": "HO00010271",
@@ -427,7 +556,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587394+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804780+00:00"
   },
   {
     "id": "HO00010065",
@@ -442,7 +571,20 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587412+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804804+00:00"
+  },
+  {
+    "id": "HO00009857",
+    "titulo": "Muña Muña",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009857?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009857",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-17T18:47:23.804941+00:00"
   },
   {
     "id": "HO00010241",
@@ -455,7 +597,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587469+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804967+00:00"
   },
   {
     "id": "HO00010408",
@@ -468,7 +610,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587484+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.804994+00:00"
   },
   {
     "id": "HO00009789",
@@ -481,7 +623,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587499+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.805018+00:00"
   },
   {
     "id": "HO00007898",
@@ -494,7 +636,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587514+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.805045+00:00"
   },
   {
     "id": "HO00010213",
@@ -507,7 +649,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587530+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.805069+00:00"
   },
   {
     "id": "HO00010058",
@@ -520,6 +662,6 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-16T21:59:33.587544+00:00"
+    "fecha_scrape": "2026-12-17T18:47:23.805093+00:00"
   }
 ]

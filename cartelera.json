@@ -11,7 +11,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218277+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140150+00:00"
   },
   {
     "id": "HO00010267",
@@ -26,20 +26,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218347+00:00"
-  },
-  {
-    "id": "HO00009184",
-    "titulo": "Boca vieja",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009184?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009184",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Chapultepec"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218437+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140199+00:00"
   },
   {
     "id": "HO00009716",
@@ -52,7 +39,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218478+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140225+00:00"
   },
   {
     "id": "HO00010396",
@@ -66,7 +53,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218509+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140250+00:00"
   },
   {
     "id": "HO00010409",
@@ -81,7 +68,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218538+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140268+00:00"
   },
   {
     "id": "HO00010410",
@@ -98,7 +85,7 @@
       "DOB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218568+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140287+00:00"
   },
   {
     "id": "HO00010394",
@@ -115,7 +102,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218603+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140341+00:00"
   },
   {
     "id": "HO00008732",
@@ -128,7 +115,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218632+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140363+00:00"
   },
   {
     "id": "HO00010399",
@@ -142,7 +129,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218658+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140380+00:00"
   },
   {
     "id": "HO00010254",
@@ -152,11 +139,12 @@
     "sala": "Cineteca Nacional",
     "sedes": [
       "Chapultepec",
-      "Las Artes"
+      "Las Artes",
+      "México"
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218682+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140399+00:00"
   },
   {
     "id": "HO00010255",
@@ -171,22 +159,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218709+00:00"
-  },
-  {
-    "id": "HO00010270",
-    "titulo": "Mi amigo el sol",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010270?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010270",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Chapultepec",
-      "Las Artes",
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218734+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140415+00:00"
   },
   {
     "id": "HO00009482",
@@ -201,7 +174,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218759+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140432+00:00"
   },
   {
     "id": "HO00010151",
@@ -215,7 +188,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218785+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140447+00:00"
   },
   {
     "id": "HO00010401",
@@ -229,7 +202,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218808+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140463+00:00"
   },
   {
     "id": "HO00007014",
@@ -242,7 +215,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218836+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140478+00:00"
   },
   {
     "id": "HO00010416",
@@ -252,11 +225,12 @@
     "sala": "Cineteca Nacional",
     "sedes": [
       "Chapultepec",
-      "Las Artes"
+      "Las Artes",
+      "México"
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:18.218862+00:00"
+    "fecha_scrape": "2026-12-18T18:34:27.140496+00:00"
   },
   {
     "id": "HO00009858",
@@ -269,7 +243,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.377840+00:00"
+    "fecha_scrape": "2026-12-18T18:34:29.079663+00:00"
   },
   {
     "id": "HO00010402",
@@ -283,7 +257,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.377882+00:00"
+    "fecha_scrape": "2026-12-18T18:34:29.079698+00:00"
   },
   {
     "id": "HO00010273",
@@ -296,7 +270,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.377936+00:00"
+    "fecha_scrape": "2026-12-18T18:34:29.079733+00:00"
   },
   {
     "id": "HO00010184",
@@ -309,7 +283,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.378036+00:00"
+    "fecha_scrape": "2026-12-18T18:34:29.079795+00:00"
   },
   {
     "id": "HO00010398",
@@ -323,7 +297,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.378063+00:00"
+    "fecha_scrape": "2026-12-18T18:34:29.079812+00:00"
   },
   {
     "id": "HO00008662",
@@ -337,7 +311,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.378088+00:00"
+    "fecha_scrape": "2026-12-18T18:34:29.079830+00:00"
   },
   {
     "id": "HO00009309",
@@ -350,70 +324,21 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.378112+00:00"
+    "fecha_scrape": "2026-12-18T18:34:29.079847+00:00"
   },
   {
-    "id": "HO00010269",
-    "titulo": "Mi vecino Totoro",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010269?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010269",
+    "id": "HO00010270",
+    "titulo": "Mi amigo el sol",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010270?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010270",
     "sala": "Cineteca Nacional",
     "sedes": [
       "Las Artes",
       "México"
     ],
-    "versiones": [
-      "DOB"
-    ],
+    "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.378279+00:00"
-  },
-  {
-    "id": "HO00010363",
-    "titulo": "Mi vecino Totoro",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010363?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Las Artes",
-      "México"
-    ],
-    "versiones": [
-      "SUB"
-    ],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.378305+00:00"
-  },
-  {
-    "id": "HO00010123",
-    "titulo": "Wildwood: El Bosque Salvaje",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010123?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010123",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Las Artes"
-    ],
-    "versiones": [
-      "DOB"
-    ],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.378435+00:00"
-  },
-  {
-    "id": "HO00010348",
-    "titulo": "Wildwood: El Bosque Salvaje",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010348?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010348",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "Las Artes",
-      "México"
-    ],
-    "versiones": [
-      "SUB"
-    ],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:20.378466+00:00"
+    "fecha_scrape": "2026-12-18T18:34:29.079890+00:00"
   },
   {
     "id": "HO00010393",
@@ -426,7 +351,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804262+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720253+00:00"
   },
   {
     "id": "HO00010175",
@@ -439,7 +364,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804339+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720304+00:00"
   },
   {
     "id": "HO00009552",
@@ -452,7 +377,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804381+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720323+00:00"
   },
   {
     "id": "HO00009528",
@@ -465,7 +390,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804432+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720353+00:00"
   },
   {
     "id": "HO00010400",
@@ -478,20 +403,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804459+00:00"
-  },
-  {
-    "id": "HO00010078",
-    "titulo": "El evangelio de la revolución",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010078?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010078",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804559+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720369+00:00"
   },
   {
     "id": "HO00009609",
@@ -504,7 +416,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804588+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720425+00:00"
   },
   {
     "id": "HO00010305",
@@ -517,20 +429,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804614+00:00"
-  },
-  {
-    "id": "HO00009930",
-    "titulo": "La pequeña hermana",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00009930?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00009930",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804705+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720440+00:00"
   },
   {
     "id": "HO00010122",
@@ -543,7 +442,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804729+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720492+00:00"
   },
   {
     "id": "HO00010271",
@@ -556,13 +455,28 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804780+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720534+00:00"
   },
   {
-    "id": "HO00010065",
-    "titulo": "Mary y Max",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010065?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010065",
+    "id": "HO00010269",
+    "titulo": "Mi vecino Totoro",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010269?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010269",
+    "sala": "Cineteca Nacional",
+    "sedes": [
+      "México"
+    ],
+    "versiones": [
+      "DOB"
+    ],
+    "clasificacion": "",
+    "fecha_scrape": "2026-12-18T18:34:31.720573+00:00"
+  },
+  {
+    "id": "HO00010363",
+    "titulo": "Mi vecino Totoro",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010363?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010363",
     "sala": "Cineteca Nacional",
     "sedes": [
       "México"
@@ -571,7 +485,7 @@
       "SUB"
     ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804804+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720589+00:00"
   },
   {
     "id": "HO00009857",
@@ -584,7 +498,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804941+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720618+00:00"
   },
   {
     "id": "HO00010241",
@@ -597,20 +511,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804967+00:00"
-  },
-  {
-    "id": "HO00010408",
-    "titulo": "Ospina Cali Colombia",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010408?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010408",
-    "sala": "Cineteca Nacional",
-    "sedes": [
-      "México"
-    ],
-    "versiones": [],
-    "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.804994+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720633+00:00"
   },
   {
     "id": "HO00009789",
@@ -623,7 +524,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.805018+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720647+00:00"
   },
   {
     "id": "HO00007898",
@@ -636,7 +537,7 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.805045+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720662+00:00"
   },
   {
     "id": "HO00010213",
@@ -649,19 +550,21 @@
     ],
     "versiones": [],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.805069+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720677+00:00"
   },
   {
-    "id": "HO00010058",
-    "titulo": "Tierra de mi padre",
-    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010058?referenceScheme=Cinema&allowPlaceHolder",
-    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010058",
+    "id": "HO00010348",
+    "titulo": "Wildwood: El Bosque Salvaje",
+    "poster": "https://rbvfcn.cinetecanacional.net/CDN/media/entity/get/FilmPosterGraphic/HO00010348?referenceScheme=Cinema&allowPlaceHolder",
+    "url": "https://www.cinetecanacional.net/detallePelicula.php?FilmId=HO00010348",
     "sala": "Cineteca Nacional",
     "sedes": [
       "México"
     ],
-    "versiones": [],
+    "versiones": [
+      "SUB"
+    ],
     "clasificacion": "",
-    "fecha_scrape": "2026-12-17T18:47:23.805093+00:00"
+    "fecha_scrape": "2026-12-18T18:34:31.720705+00:00"
   }
 ]
